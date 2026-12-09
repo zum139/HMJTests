@@ -10,6 +10,22 @@
 	</properties>
 <dependencies>
 
+	<!-- JUnit 5 для запуска тестов и проверок (assert) -->
+	<dependency>
+		<groupId>org.junit.jupiter</groupId>
+		<artifactId>junit-jupiter</artifactId>
+		<version>5.11.4</version>
+		<scope>test</scope>
+	</dependency>
+
+	<!-- Mockito для подмены (мокирования) UserDao -->
+	<dependency>
+		<groupId>org.mockito</groupId>
+		<artifactId>mockito-junit-jupiter</artifactId>
+		<version>5.14.2</version>
+		<scope>test</scope>
+	</dependency>
+
 	<!-- Source: https://mvnrepository.com/artifact/org.hibernate/hibernate-core -->
 	<dependency>
 		<groupId>org.hibernate.orm</groupId>

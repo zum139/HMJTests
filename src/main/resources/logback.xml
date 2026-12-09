@@ -1,6 +1,6 @@
 <configuration>
     <property name="LOG_FILE" value="LogFile" />
-    <property name="LOG_DIR" value="D:/Projects/Java/HibernateApp/logs" />
+    <property name="LOG_DIR" value="D:/Projects/Java/HMJTests/logs" />
 
     <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
         <encoder>

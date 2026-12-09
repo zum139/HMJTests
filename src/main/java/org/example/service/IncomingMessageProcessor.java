@@ -1,4 +1,4 @@
-package org.example;
+package org.example.service;
 
 import org.example.dao.UserDao;
 import org.example.entity.User;
@@ -14,6 +14,17 @@ public class IncomingMessageProcessor {
     User user = new User();
     private static final Logger incomingLogger = LoggerFactory.
             getLogger(IncomingMessageProcessor.class);
+    private final UserDao userDao;
+
+    // Конструктор для тестов (сюда Mockito передаст @Mock)
+    public IncomingMessageProcessor(UserDao userDao) {
+        this.userDao = userDao;
+    }
+
+    // Обычный конструктор для работы программы
+    public IncomingMessageProcessor() {
+        this.userDao = new UserDao();
+    }
 
     public void incomingMessageCreate(){
             var scannerItems = new Scanner(System.in);
@@ -24,10 +35,12 @@ public class IncomingMessageProcessor {
                 System.out.print("age: ");
                 user.setAge(scannerItems.next());
                 System.out.print("email: ");
-                user.setEmail(scannerItems.next());
+                var emailValidation = scannerItems.next();
+                if (mailValidate(emailValidation)){
+                    user.setEmail(emailValidation);
+                }
                 user.setCreatedAt(LocalDateTime.now());
-                UserDao userItem = new UserDao();
-                userItem.save(user);
+                userDao.save(user);
                 incomingLogger.info("Юзер создан с: id {}, name {}",
                         user.getId(), user.getName());
             } catch (Exception e){
@@ -79,5 +92,9 @@ public class IncomingMessageProcessor {
         } catch (Exception e){
             incomingLogger.error("Произошла ошибка удаления: {}", e);
         }
+    }
+    private boolean mailValidate (String str){
+        boolean boolMailValidate = str.matches("^[/w.-]+@[/w.-]+//.+//w+$");
+        return boolMailValidate;
     }
 }

@@ -1,6 +1,6 @@
 package org.example.util;
 
-import org.example.IncomingMessageProcessor;
+import org.example.service.IncomingMessageProcessor;
 import org.hibernate.SessionFactory;
 import org.hibernate.cfg.Configuration;
 import org.slf4j.Logger;

@@ -1,0 +1,13 @@
+2026-12-08 21:06:45.961 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name1
+2026-12-09 10:24:03.038 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name1
+2026-12-09 11:24:04.006 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name1
+2026-12-09 12:36:48.887 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name2
+2026-12-09 12:36:48.918 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name1
+2026-12-09 13:09:50.266 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name2
+2026-12-09 13:09:50.311 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name1
+2026-12-09 13:12:35.310 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name2
+2026-12-09 13:12:35.343 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name1
+2026-12-09 13:19:15.342 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name1
+2026-12-09 13:19:15.373 [main] INFO  o.example.IncomingMessageProcessor - Юзер создан с: id null, name name2
+2026-12-09 13:25:36.304 [main] INFO  o.e.s.IncomingMessageProcessor - Юзер создан с: id null, name name1
+2026-12-09 13:25:36.335 [main] INFO  o.e.s.IncomingMessageProcessor - Юзер создан с: id null, name name2

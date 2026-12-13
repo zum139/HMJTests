@@ -17,15 +17,15 @@ import static org.mockito.Mockito.*;
 import static org.mockito.Mockito.verify;
 
 
-@ExtendWith(MockitoExtension.class) // Включаем Mockito
+@ExtendWith(MockitoExtension.class)
 class IncomingMessageProcessorTest {
 
     @Mock
-    private UserDao userDao; // Создаём «пустышку» UserDao (в БД не ходит)
+    private UserDao userDao;
 
 
     @InjectMocks
-    private IncomingMessageProcessor processor; // Mockito сам передаст userDao в конструктор!
+    private IncomingMessageProcessor processor;
 
     @Test
     void incomingMessageCreate_WhenEmailIsInvalid_ShouldThrowException (){
@@ -47,6 +47,6 @@ class IncomingMessageProcessorTest {
 
         // Тест летит с ошибкой, но по сути так и должно быть.
         // Главное он увидел, что не валидная почта не записалась в новой строке.
-        verify(userDao, never()).save(any());
+        verify(userDao, never()).save(any(User.class));
     }
 }

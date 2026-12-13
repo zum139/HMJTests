@@ -16,12 +16,10 @@ public class IncomingMessageProcessor {
             getLogger(IncomingMessageProcessor.class);
     private final UserDao userDao;
 
-    // Конструктор для тестов (сюда Mockito передаст @Mock)
     public IncomingMessageProcessor(UserDao userDao) {
         this.userDao = userDao;
     }
 
-    // Обычный конструктор для работы программы
     public IncomingMessageProcessor() {
         this.userDao = new UserDao();
     }
